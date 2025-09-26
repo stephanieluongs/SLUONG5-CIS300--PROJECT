@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Contact • Rejuvestix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Rejuvestix—ask about flavors, wholesale, or collabs. Includes a demo form (no server action).">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="container navbar">
+      <a class="logo" href="index.html">Rejuvestix</a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <section class="card">
+      <h1>Contact Us</h1>
+
+      <p><strong>Email link (no mailto):</strong>
+        <button class="btn" type="button"
+          onclick="emailUs('bryan@rejuvestix.com','Rejuvestix Inquiry','Hi Rejuvestix team, I had a question about…')">
+          Email Rejuvestix via Gmail
+        </button>
+        <small class="hint">Copies the address & opens Gmail compose in a new tab.</small>
+      </p>
+
+      <form action="#" method="post" novalidate>
+        <div>
+          <label for="name">Full Name</label>
+          <input id="name" name="name" type="text" placeholder="Jane Doe" required>
+        </div>
+
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="jane@example.com" required>
+        </div>
+
+        <div>
+          <label for="flavor">Favorite Flavor</label>
+          <select id="flavor" name="flavor" required>
+            <option value="">Choose one</option>
+            <option>Lychee</option>
+            <option>Yuzu</option>
+            <option>Mango</option>
+            <option>Black Plum</option>
+            <option>Dragon Fruit</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="6" placeholder="How can we help?" required></textarea>
+        </div>
+
+        <div>
+          <label><input type="checkbox" name="agree" required> I agree this is a demo form with no server processing.</label>
+        </div>
+
+        <button class="btn" type="submit">Submit</button>
+        <small class="hint">Per the assignment, the form uses action="#" and will not send.</small>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Rejuvestix • <a href="https://www.asu.edu/" target="_blank" rel="noopener">External: ASU</a></p>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>

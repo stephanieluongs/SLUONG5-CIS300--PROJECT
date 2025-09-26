@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>About • Rejuvestix Story & Video</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Why Rejuvestix exists and how we crafted Asian-inspired, zero-sugar hydration. Includes a short HTML5 video.">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:wght@700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="container navbar">
+      <a class="logo" href="index.html">Rejuvestix</a>
+      <nav class="navlinks" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html" aria-current="page">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="container">
+    <article class="card">
+      <h1>Our Why</h1>
+      <p>We started Rejuvestix after realizing most hydration options were either sugar bombs or tasted… meh. So we built clean electrolyte sticks with flavor profiles we grew up loving—made for athletes, service workers, students, and anyone who wants to feel good all day.</p>
+
+      <video controls width="100%" poster="assets/img/about.jpg">
+        <source src="assets/video/rejuvestix.mp4" type="video/mp4">
+        Your browser doesn’t support HTML5 video.
+      </video>
+
+      <p style="margin-top:.75rem"><strong>Tip:</strong> keep this clip under a minute so your final ZIP stays small.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>© <span id="year"></span> Rejuvestix • <a href="https://www.asu.edu/" target="_blank" rel="noopener">External: ASU</a></p>
+    </div>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </footer>
+</body>
+</html>
